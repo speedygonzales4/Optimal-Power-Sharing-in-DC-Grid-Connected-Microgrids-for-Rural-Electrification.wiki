@@ -1,1 +1,1 @@
-Welcome to the Optimal-Power-Sharing-in-DC-Grid-Connected-Microgrids-for-Rural-Electrification wiki!
+Welcome to the GC-DC Microgrid wiki! Use the navigation pane on the right to explore the wiki.
