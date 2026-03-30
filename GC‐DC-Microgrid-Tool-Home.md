@@ -9,7 +9,7 @@ The proposed GC-DCMG optimal power sharing framework is organized into a set of 
 The image above shows the modular system architecture of the GC-DCMG optimal power sharing framework, outlining the workflow from test case execution and data processing through optimization to final result visualization and reporting.
 
 
-<img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/ac6f0429-4546-4c56-a730-1d5951fc260d" />
+<img width="550" height="900" alt="image" src="https://github.com/user-attachments/assets/ac6f0429-4546-4c56-a730-1d5951fc260d" />
 
 
 The above flowchart shows the step-by-step optimal power sharing process, from node classification and feasibility checks to optimal power flow solution, dispatch scheduling, and result generation in a grid-connected DC microgrid.
