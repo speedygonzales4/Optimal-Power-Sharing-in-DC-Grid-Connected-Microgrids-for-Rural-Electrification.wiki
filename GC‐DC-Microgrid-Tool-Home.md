@@ -24,11 +24,12 @@ This stage is implemented through build_tc1_7bus.m, build_tc2_14bus.m, and build
 This stage is handled by read_pv_and_load_csv.m, which imports time-series PV generation and load demand data from external CSV files. The function processes raw data into normalized hourly profiles, ensures consistent time intervals, and prepares the inputs for the OPF formulation. This allows the framework to simulate realistic, time-varying operating conditions.
 
 ## Optimization Engine
-This is the core computational stage, driven by solve_opf_24h.m, which performs a sequential 24-hour simulation. At each time step, it calls solve_opf_hour_fmincon, which formulates and solves a constrained nonlinear optimization problem using MATLAB’s fmincon solver. Supporting functions include:
+This is the core computational stage, driven by solve_opf_24h.m, which performs a sequential 24-hour simulation. At each time step, it calls solve_opf_hour_fmincon, which formulates and solves a constrained nonlinear optimization problem using [MATLAB's fmincon solver](https://www.mathworks.com/help/optim/ug/fmincon.html). Supporting functions include:
 * opf_index.m, which organizes and maps decision variables (e.g., voltages, power flows, battery power, SOC)
 * opf_objective.m, which defines the objective function, including distribution and converter losses
 * opf_constraints.m, which enforces system constraints such as power balance, voltage limits, and battery dynamics
 * opf_unpack.m, which extracts and structures the optimized results for further use
+
 Together, these functions enable optimal power sharing, ensuring efficient dispatch of generation, storage, and grid interaction.
 
 ## Post-Processing and Reporting
